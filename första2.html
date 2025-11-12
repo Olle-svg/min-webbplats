@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8" />
+    <title>Info – Produktionsteknik</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: auto;
+            padding: 20px;
+            width: 800px;
+            height: 400vh;
+            background: linear-gradient(45deg, #d456e4, #915ff4,#544aea, #a1c4fd, #c2e9fb, #c1c1c1);
+            background-size: 400% 400%;
+            animation: bg 15s ease infinite;
+        }
+        @keyframes bg {
+            0%,100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+        h1, h2 {
+            text-align: center;
+        }
+        p {
+            line-height: 2;
+        }
+        .infobox {
+            background: rgba(255,255,255,0.8);
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        .textruta3{
+            position: absolute;
+            top: 600px;
+            left: 50%;
+            transform: translate(-50%);
+            height: 1700px;
+            width: 1200px;
+            background: linear-gradient(-45deg, #d36ae1, #a078ef,#7d75ee, #b4d0fd, #daf4ff, #ededed);
+            border-radius: 50px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: transform 0.4s ease;
+        }
+        .button3 {
+            position: absolute;
+            top: 450px;
+            left: 50%;
+            transform: translateX(-50%);
+            padding: 17px 25px;
+            text-decoration: none;
+            background: linear-gradient(45deg, #f7971e, #ffd200);
+            color: black;
+            border-radius: 5px;
+        }
+        .button3:hover {
+            background: linear-gradient(45deg, #e6891c, #e6be00);
+        }
+        #scroll {
+        position: fixed;
+        right: 10px;
+        bottom: 10px;
+        cursor: pointer;
+        width: 50px;
+        height: 50px;
+        background-color: #3498db;
+        text-indent: -9999px;
+        display: none;
+        border-radius: 60px;
+        transition: all 0.3s ease;
+        z-index: 1000;
+    }
+    #scroll span {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        margin-left: -8px;
+        margin-top: -12px;
+        height: 0;
+        width: 0;
+        border: 8px solid transparent;
+        border-bottom-color: #ffffff;
+    }
+    #scroll:hover {
+        background-color: #e74c3c;
+    }
+    .content {
+        background: rgba(255,255,255,0.9);
+        padding: 30px;
+        margin: 50px 0;
+        border-radius: 15px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    </style>
+</head>
+<body>
+    <h1>Om Produktionsteknik</h1>
+    <p>
+        Produktionsteknik handlar om hur man planerar, organiserar och utvecklar tillverkning 
+        så att den blir så effektiv, hållbar och kostnadsmedveten som möjligt. 
+        Här är några viktiga delar inom området:
+    </p>
+
+    <div class="infobox">
+        <h2>Visste du att...</h2>
+        <p>
+            Sverige är ett av de länder i världen som kommit längst med att använda automation 
+            och robotar i industrin.
+        </p>
+    </div>
+    <a class="button3" href="första1.html">🏠︎ Tillbaka till startsidan</a>
+    <div class="textruta3"></div>
+    <a href="#" id="scroll"><span></span></a>
+    <script>
+        $(document).ready(function(){ 
+            $(window).scroll(function(){ 
+                if ($(this).scrollTop() > 100) { 
+                    $('#scroll').fadeIn(); 
+                } else { 
+                    $('#scroll').fadeOut(); 
+                } 
+            }); 
+            $('#scroll').click(function(){ 
+                $("html, body").animate({ scrollTop: 0 }, 600); 
+                return false; 
+            }); 
+        });
+    </script>
+</body>
+</html>

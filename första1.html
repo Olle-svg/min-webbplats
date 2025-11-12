@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8" />
+    <title>Enkelt HTML dokument</title>
+</head>
+<style>
+        .rubrik{
+            text-align: center;
+            margin-top: 75px;
+            font-size: 42px;
+            color: white;
+            text-shadow: 0 3px 8px rgba(0,0,0,0.3);
+            animation: float 4s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        body{
+            font-family: sans-serif;
+            width: 500px;
+            height: 50vh;
+            margin:auto;
+            background: linear-gradient(45deg, #d456e4, #915ff4,#544aea, #a1c4fd, #c2e9fb, #c1c1c1);
+            background-size:400% 400%;
+        }
+        .nav{
+            position: fixed;
+            font-family: sans-serif;
+            top: 2px;
+            left: 5px;
+            width: 1250px;
+            height: 45px;
+            margin:auto;
+            background: rgba(0, 0, 0, 0.2);
+        }
+        .button{
+            background: linear-gradient(45deg, #f7971e, #ffd200);
+            box-shadow: 0 0 10px rgba(255, 200, 50, 0.4);
+            color: black;
+            text-decoration: none;
+            padding: 5px 10px;
+            margin: 5px;
+            border-radius: 25px;
+        }
+        .button1{
+            position: absolute;
+            left: 5px;
+            top: 2px;
+        }
+        .button2{
+            position: absolute;
+            left: 120px;
+            top: 2px;
+        }
+        .button:hover{
+            transform: scale(1.05);
+            box-shadow: 0 0 10px rgba(255, 200, 50, 0.8);
+        }
+        .image1{
+            position: absolute;
+            height: 300px;
+            width: 600px;
+            top: 175px;
+            left: 65%;
+            transform: translateX(-50%);
+        }
+        .textruta{
+            position: absolute;
+            height: 350px;
+            width: 200px;
+            background: linear-gradient(-45deg, #d36ae1, #a078ef,#7d75ee, #b4d0fd, #daf4ff, #ededed);
+            border-radius: 50px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: transform 0.4s ease;
+        }
+        .textruta:hover {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+        .textruta1{
+            position: absolute;
+            top: 150px;
+            left: 50%;
+            transform: translateX(-167%);
+        }
+        .textruta2{
+            position: absolute;
+            top: 150px;
+            left: 12%;
+            transform: translateX(-50%);
+        }
+</style>
+<body>
+    <div class="nav">
+        <a class="button button1" href="första2.html">Kort fakta</a>
+        <a class="button button2" href="första3.html">sida2</a>
+    </div>
+    <img class="image1" src="Produktionsteknik.jpg" alt="Bild">
+    <h1
+    class="rubrik"> Produktionsteknik
+    </h1>
+    <div class="textruta textruta1">
+    </div>
+    <div class="textruta textruta2">
+    </div>
+
+    </body>
+</html>
